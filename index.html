@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Simulations | Interactive Learning</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+
+        .simulations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .sim-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .sim-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .sim-icon {
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .sim-content {
+            padding: 1.5rem;
+        }
+
+        .sim-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .sim-description {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .sim-status {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.25rem 0.75rem;
+            background: #10b981;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .sim-status.coming-soon {
+            background: #f59e0b;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 3rem;
+            opacity: 0.9;
+        }
+
+        .github-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .github-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interactive Physics Simulations</h1>
+            <p class="subtitle">Explore the wonders of physics through interactive visualizations</p>
+        </header>
+
+        <div class="simulations-grid">
+            <!-- Electromagnetic Generator Simulation -->
+            <a href="electromagnetic-sim/dist/index.html" class="sim-card">
+                <div class="sim-icon">⚡</div>
+                <div class="sim-content">
+                    <h2 class="sim-title">Electromagnetic Generator</h2>
+                    <p class="sim-description">
+                        Explore how electromagnetic induction works! Interact with a bar magnet, coil, and see
+                        magnetic field lines in real-time. Watch as mechanical energy converts to electrical energy.
+                    </p>
+                    <span class="sim-status">Available</span>
+                </div>
+            </a>
+
+            <!-- Placeholder for future simulations -->
+            <div class="sim-card" style="opacity: 0.7; cursor: not-allowed;">
+                <div class="sim-icon">🌊</div>
+                <div class="sim-content">
+                    <h2 class="sim-title">Wave Mechanics</h2>
+                    <p class="sim-description">
+                        Visualize wave propagation, interference patterns, and resonance phenomena.
+                        Perfect for understanding wave properties and behaviors.
+                    </p>
+                    <span class="sim-status coming-soon">Coming Soon</span>
+                </div>
+            </div>
+
+            <div class="sim-card" style="opacity: 0.7; cursor: not-allowed;">
+                <div class="sim-icon">🪐</div>
+                <div class="sim-content">
+                    <h2 class="sim-title">Orbital Mechanics</h2>
+                    <p class="sim-description">
+                        Simulate planetary orbits, gravitational interactions, and launch trajectories.
+                        Explore Kepler's laws in action.
+                    </p>
+                    <span class="sim-status coming-soon">Coming Soon</span>
+                </div>
+            </div>
+
+            <div class="sim-card" style="opacity: 0.7; cursor: not-allowed;">
+                <div class="sim-icon">🔬</div>
+                <div class="sim-content">
+                    <h2 class="sim-title">Optics & Light</h2>
+                    <p class="sim-description">
+                        Experiment with lenses, mirrors, and light rays. Understand refraction,
+                        reflection, and optical phenomena.
+                    </p>
+                    <span class="sim-status coming-soon">Coming Soon</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with passion for physics education</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="https://github.com" class="github-link">View on GitHub</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
